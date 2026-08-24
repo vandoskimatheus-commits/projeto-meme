@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Minha Página - Front-End</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <!-- Cabeçalho da página -->
+    <header class="cabecalho">
+      <h1>-XHAKINHA-</h1>
+      <nav>
+        <ul class="menu">
+          <li><a href="#home">Home</a></li>
+          <li><a href="#sobre">Sobre</a></li>
+          <li><a href="#projetos">Projetos</a></li>
+          <li><a href="#contato">Contato</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- Seção Home -->
+    <section id="home" class="secao">
+      <h2>Bem-vindo</h2>
+      <p>xhaquinha.</p>
+
+      <!-- Exemplo de imagem posicionada -->
+      <div class="container-imagem">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRY-YBkFM15ks9m1Gk2v5OubgCRVdXp9dO71AtuJPf70jCzooH8svuydw&s=10"
+        />
+      </div>
+    </section>
+
+    <!-- Seção Sobre - Modelo de caixa -->
+    <section id="sobre" class="secao fundo-cinza">
+      <h2>Modelo de Caixa (Box Model)</h2>
+      <div class="box-model-exemplo">
+        <p><strong>Conteúdo</strong> - Texto ou imagem dentro da caixa</p>
+      </div>
+      <div class="box-model-exemplo padding">
+        <p><strong>Padding</strong> - Espaço interno ao redor do conteúdo</p>
+      </div>
+      <div class="box-model-exemplo borda">
+        <p><strong>Borda</strong> - Contorno da caixa</p>
+      </div>
+      <div class="box-model-exemplo margem">
+        <p><strong>Margem</strong> - Espaço externo entre caixas</p>
+      </div>
+    </section>
+
+    <!-- Seção Projetos - Vídeo -->
+    <section id="projetos" class="secao">
+      <h2>oral-b</h2>
+      <div class="container-video">
+        <video
+          controls
+          width="100%"
+          poster="https://i.ytimg.com/an_webp/84_if26ryDc/mqdefault_6s.webp?du=3000&sqp=CM30ndIG&rs=AOn4CLBYQsaCPQznw5gbjRiyIYAwm58DMA"
+        >
+          <source src="" />
+        </video>
+        <p class="legenda">Vídeo responsivo com CSS</p>
+      </div>
+    </section>
+
+    <!-- Seção Contato - Formulário -->
+    <section id="contato" class="secao fundo-cinza">
+      <h2>Formulário de Contato</h2>
+      <form class="formulario">
+        <label for="nome">Nome:</label>
+        <input type="text" id="nome" name="nome" required />
+
+        <label for="email">E-mail:</label>
+        <input type="email" id="email" name="email" required />
+
+        <label for="mensagem">Mensagem:</label>
+        <textarea id="mensagem" name="mensagem" rows="4" required></textarea>
+
+        <button type="submit" class="botao">Enviar</button>
+      </form>
+    </section>
+
+    <!-- Rodapé -->
+    <footer class="rodape">
+      <p>&copy; 2025 - Curso Técnico em Desenvolvimento de Sistemas</p>
+      <p>
+        <a href="https://github.com" target="_blank">GitHub</a> |
+        <a href="https://www.alura.com.br" target="_blank">Alura</a>
+      </p>
+    </footer>
+  </body>
+</html>
